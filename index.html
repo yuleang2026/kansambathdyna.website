@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dyna Era – UGC Portfolio</title>
+<meta name="description" content="Dyna Era is a skincare and beauty UGC and influencer creator making honest reviews and ASMR unboxings for brands.">
+<meta property="og:title" content="Dyna Era – UGC &amp; Influencer Portfolio">
+<meta property="og:description" content="Honest skincare reviews and ASMR unboxings. 15+ brands. See my work and plan a video.">
+<meta name="theme-color" content="#f8cfdb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@400;500&amp;family=Pinyon+Script&amp;family=Noto+Sans+Khmer:wght@400;500;600&amp;display=swap">
+<style>
+:root{
+  --bg:#fff0f5; --text:#3d2519;
+  --pink:#f8cfdb; --brown:#5a3a2e; --cream:#f5edd8; --ink:#3d2519;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1210;--text:#f5e6df}}
+:root[data-theme="dark"]{--bg:#1b1210;--text:#f5e6df}
+html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 "Jost",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid #d86f93;outline-offset:3px;border-radius:6px}
+main{max-width:1100px;margin:0 auto;padding:20px;display:grid;gap:20px}
+.card{border:2px solid var(--ink);border-radius:28px;overflow:hidden;color:var(--ink)}
+.s{font-family:"Pinyon Script","Cormorant Garamond",cursive;font-weight:400}
+h1,h2{font:600 clamp(34px,6vw,58px)/1 "Cormorant Garamond",Georgia,serif;margin:0;letter-spacing:.01em}
+h2 .s,h1 .s{font-size:1.35em}
+.stripes{background:repeating-linear-gradient(90deg,#4a2f25 0 36px,#573629 36px 72px);color:var(--cream)}
+.topnav{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between;padding:10px 22px;background:var(--pink);border-bottom:2px solid var(--ink);font:500 12px "Jost",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.topnav a{text-decoration:none}
+.hero{min-height:480px;padding:48px;display:flex;flex-direction:column;justify-content:flex-end;gap:18px;
+  background:radial-gradient(circle at 75% 30%,#fff 0,#fbe3ec 35%,#f2b5c9 100%)}
+.hero .name{font-size:clamp(64px,13vw,150px);line-height:.95;color:var(--brown)}
+.hero p{margin:0;font:500 clamp(18px,3vw,26px) "Cormorant Garamond",serif;letter-spacing:.18em;text-transform:uppercase}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{padding:8px 18px;border:1.5px solid var(--ink);border-radius:999px;text-decoration:none;font-weight:500;background:rgba(255,255,255,.6)}
+.two{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;padding:32px;align-items:center}
+.arch{border-radius:200px 200px 22px 22px;aspect-ratio:3/4;width:100%;max-width:300px;margin:0 auto;border:2px solid var(--ink);
+  background:linear-gradient(170deg,#fff,#f6c3d3);display:grid;place-items:center;font:400 84px "Pinyon Script",cursive;color:var(--brown)}
+.paper{background:var(--cream);color:var(--ink);border-radius:20px;padding:30px}
+.paper h2{margin-bottom:14px}.paper p{margin:0 0 12px}
+.pinkcard{background:var(--pink)}
+.head{padding:30px 32px 0}
+.niche{display:grid;grid-template-columns:1fr .8fr 1fr;gap:28px;padding:28px 32px 36px;align-items:center}
+.pills{display:grid;gap:14px}
+.pills span{background:var(--brown);color:var(--cream);border-radius:999px;padding:16px;text-align:center;font:500 13px "Jost";letter-spacing:.12em;text-transform:uppercase}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:10px;font:500 13px "Jost";letter-spacing:.1em;text-transform:uppercase}
+.list li::before{content:"– "}
+.creamcard{background:var(--cream)}
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:24px 32px 36px}
+.phone{text-align:center;font:500 13px "Jost";letter-spacing:.1em;text-transform:uppercase}
+.screen{aspect-ratio:9/16;border:7px solid #1c1210;border-radius:24px;margin-bottom:10px;display:grid;place-items:center;background:linear-gradient(160deg,var(--c1),var(--c2))}
+.screen i{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.85);display:grid;place-items:center}
+.screen i::after{content:"";border-left:14px solid #3d2519;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:24px 32px 36px}
+.pk div{border:1.5px solid var(--ink);border-radius:18px;padding:22px;background:rgba(255,255,255,.45)}
+.pk h3{font:600 22px "Cormorant Garamond",serif;margin:0 0 10px;letter-spacing:.06em;text-transform:uppercase}
+.pk ul{margin:0 0 14px;padding-left:18px}
+.pk b{font:400 26px "Pinyon Script",cursive}
+.contact{padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+.contact h2{font-size:clamp(34px,6vw,64px);color:var(--cream)}
+.contact .socials a{background:var(--cream);color:var(--ink)}
+.note{font-size:14px;opacity:.8;margin-top:6px}
+@media (max-width:820px){
+  .two,.niche,.contact{grid-template-columns:1fr}.phones{grid-template-columns:repeat(2,1fr)}.pk{grid-template-columns:1fr}
+  .hero,.contact{padding:28px}
+}
+.arch{overflow:hidden}.arch img{width:100%;height:100%;object-fit:cover;display:block}
+.screen{overflow:hidden}.screen img{grid-area:1/1;width:100%;height:100%;object-fit:cover;display:block}.screen i{grid-area:1/1;z-index:1}
+.brands{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:0 32px 32px}.brands b{font:600 20px "Cormorant Garamond",serif;margin-right:6px}.brands span{border:1.5px solid var(--ink);border-radius:999px;padding:6px 16px;font-weight:500;font-size:14px}
+a.phone{display:block;color:inherit;text-decoration:none}
+.brandlist{display:flex;flex-wrap:wrap;gap:12px;padding:24px 32px 34px}.brandlist span{background:var(--cream);border:1.5px solid var(--ink);border-radius:999px;padding:11px 22px;font-weight:500}.brandlist span:nth-child(3n){background:var(--brown);color:var(--cream)}
+
+.hero{flex-direction:row;align-items:center;justify-content:space-between;position:relative;overflow:hidden;gap:32px}
+.hero .htext{position:relative;z-index:1;display:grid;gap:16px}
+.hero .name{font-size:clamp(56px,10vw,120px)}.hero .name span{display:inline-block}
+.hero .tag{text-transform:none;letter-spacing:0;font:400 18px/1.5 "Jost",sans-serif;max-width:34ch}
+.hero .arch{flex:0 0 260px;margin:0;position:relative;z-index:1}
+.blob{position:absolute;border-radius:50%;filter:blur(38px);opacity:.6;pointer-events:none}.b1{width:240px;height:240px;background:#fff;top:-60px;left:34%}.b2{width:200px;height:200px;background:#f29cb9;bottom:-50px;right:22%}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:22px;padding:24px 32px 36px}.gallery figure{margin:0}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;border:3px solid var(--cream);display:block;transition:transform .4s ease}
+.gallery figure:nth-child(odd) img{transform:rotate(-2deg)}.gallery figure:nth-child(even) img{transform:rotate(2deg)}.gallery figure:hover img{transform:rotate(0) scale(1.04)}
+.gallery figcaption{text-align:center;font:500 13px "Jost";letter-spacing:.1em;text-transform:uppercase;margin-top:12px}
+.marq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{flex-wrap:nowrap;width:max-content;padding:24px 12px 34px 0}.track span{white-space:nowrap}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px;padding:24px 32px 34px}
+blockquote{margin:0;background:var(--pink);border:1.5px solid var(--ink);border-radius:18px;padding:22px}
+blockquote p{margin:0 0 12px;font:500 21px/1.35 "Cormorant Garamond",serif;font-style:italic}blockquote cite{font-style:normal;font-weight:500;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+#bar{position:fixed;top:0;left:0;height:4px;width:100%;background:linear-gradient(90deg,#f29cb9,#5a3a2e);transform:scaleX(0);transform-origin:left;z-index:50}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.pills span,.list li,.brandlist span{transition:transform .25s ease}.pills span:hover,.brandlist span:hover{transform:translateY(-3px) scale(1.04)}
+.phone .screen{transition:transform .35s ease}.phone:hover .screen{transform:translateY(-8px) rotate(-1.5deg)}
+@media (prefers-reduced-motion:no-preference){
+ .name span,.hero .htext>p,.hero .socials{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+ .name span+span{animation-delay:.15s}.hero .htext>p{animation-delay:.35s}.hero .socials{animation-delay:.5s}
+ .hero .arch{animation:bob 6s ease-in-out infinite}.b1{animation:drift 9s ease-in-out infinite}.b2{animation:drift 11s ease-in-out infinite reverse}
+ .screen i{animation:pulse 2.2s ease-out infinite}.track{animation:scroll 34s linear infinite}.marq:hover .track{animation-play-state:paused}
+}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}@keyframes bob{50%{transform:translateY(-12px) rotate(1deg)}}
+@keyframes drift{50%{transform:translate(30px,20px)}}@keyframes pulse{from{box-shadow:0 0 0 0 rgba(255,255,255,.8)}to{box-shadow:0 0 0 18px rgba(255,255,255,0)}}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track{flex-wrap:wrap;width:auto;padding:24px 32px 34px}.track [aria-hidden]{display:none}}
+@media (max-width:820px){.hero{flex-direction:column-reverse;align-items:flex-start}.hero .arch{flex-basis:auto;width:200px}}
+
+.rot{font:400 1.6em "Pinyon Script",cursive;color:var(--brown);display:inline-block;transition:opacity .35s,transform .35s}.rot.out{opacity:0;transform:translateY(8px)}
+.pk .best{background:var(--brown);color:var(--cream);position:relative}.badge{position:absolute;top:-13px;right:16px;background:#f29cb9;color:#2b1a35;border-radius:999px;padding:4px 14px;font:500 12px "Jost";letter-spacing:.1em;text-transform:uppercase}
+.builder{display:grid;gap:18px;padding:24px 32px 36px}.grp{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.grp b{flex-basis:100%;font:600 20px "Cormorant Garamond",serif}
+.chip{border:1.5px solid var(--ink);background:var(--cream);color:var(--ink);border-radius:999px;padding:10px 18px;font:500 15px "Jost",sans-serif;cursor:pointer;transition:transform .2s,background .2s}.chip:hover{transform:translateY(-2px)}.chip.on{background:var(--brown);color:var(--cream)}
+#msg{width:100%;border:1.5px solid var(--ink);border-radius:16px;padding:14px;background:rgba(255,255,255,.7);color:var(--ink);font:400 16px/1.5 "Jost",sans-serif;resize:none}
+.acts{display:flex;flex-wrap:wrap;gap:10px}.act{padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);background:var(--brown);color:var(--cream);font:500 15px "Jost",sans-serif;text-decoration:none;cursor:pointer}.act.alt{background:transparent;color:var(--ink)}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--brown);color:var(--cream);padding:12px 20px;border-radius:999px;border:2px solid var(--cream);text-decoration:none;font-weight:500;box-shadow:0 10px 24px -10px #000}
+@media (prefers-reduced-motion:no-preference){.fab{animation:fabp 2.4s ease-in-out infinite}.pk .best{animation:glow 3s ease-in-out infinite}}
+@keyframes fabp{50%{transform:translateY(-5px)}}@keyframes glow{50%{box-shadow:0 0 0 6px rgba(242,156,185,.45)}}
+.phones{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:20px}.phone{flex:0 0 210px;scroll-snap-align:start}
+.open{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:14px;background:rgba(255,255,255,.75);border:1.5px solid var(--ink);border-radius:999px;padding:5px 14px;width:max-content}.open i{width:9px;height:9px;border-radius:50%;background:#2fa86b}
+.steps{list-style:none;margin:0;padding:24px 32px 36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:18px;counter-reset:s}.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:10px}.steps li::before{content:counter(s);font:400 46px/1 "Pinyon Script",cursive;display:block;color:var(--brown)}.steps b{font:600 21px "Cormorant Garamond",serif}.steps span{display:block;font-size:15px}
+#brand{width:100%;max-width:420px;border:1.5px solid var(--ink);border-radius:999px;padding:11px 18px;background:rgba(255,255,255,.8);color:var(--ink);font:400 16px "Jost",sans-serif}
+.sticky{position:fixed;top:0;left:0;right:0;z-index:45;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:calc(10px + env(safe-area-inset-top,0px)) 20px 10px;background:var(--pink);border-bottom:2px solid var(--ink);color:var(--ink);transition:transform .35s,visibility .35s}.sticky:not(.show){transform:translateY(-110%);visibility:hidden}
+.sticky b{font:400 28px "Pinyon Script",cursive;white-space:nowrap}.sticky div{display:flex;gap:18px;font:500 12px "Jost",sans-serif;letter-spacing:.12em;text-transform:uppercase}.sticky a{text-decoration:none}
+.fab{transition:opacity .3s}.fab.hide{opacity:0;pointer-events:none}
+.foot{max-width:1100px;margin:0 auto;padding:10px 20px 90px;text-align:center;font-size:14px;opacity:.85}
+@media (max-width:640px){.sticky div a:nth-child(-n+2){display:none}}
+@media (max-width:400px){.sticky{gap:10px;padding-left:14px;padding-right:14px}.sticky div{gap:12px}.sticky div a:nth-child(3){display:none}}
+@media (prefers-reduced-motion:no-preference){.open i{animation:ping 1.8s ease-out infinite}}
+@keyframes ping{from{box-shadow:0 0 0 0 rgba(47,168,107,.6)}to{box-shadow:0 0 0 10px rgba(47,168,107,0)}}
+.km-only{display:none}html[lang="km"] .km-only{display:inline}html[lang="km"] .en-only{display:none}
+.langbtn{border:1.5px solid var(--ink);background:var(--cream);color:var(--ink);border-radius:999px;padding:4px 14px;font:500 13px "Noto Sans Khmer","Jost",sans-serif;cursor:pointer}
+html[lang="km"] *{font-family:"Noto Sans Khmer","Jost",system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important}
+html[lang="km"] .name,html[lang="km"] .name span,html[lang="km"] .sticky b{font-family:"Pinyon Script",cursive!important}
+html[lang="km"] body{line-height:1.95}html[lang="km"] h2{line-height:1.5}
+</style>
+</head>
+<body>
+<nav class="sticky" id="sticky" aria-label="Quick links"><b>Dyna Era</b><div><a href="#videos">Videos</a><a href="#brands">Brands</a><a href="#rates">Rates</a><a href="#brief">Plan</a><a href="#contact">Contact</a><button type="button" class="langbtn" aria-label="Switch language">ខ្មែរ</button></div></nav>
+<a class="fab" href="#brief">Work with me ♡</a>
+<div id="bar" aria-hidden="true"></div>
+<main>
+  <header class="card" id="top">
+    <nav class="topnav" aria-label="Sections"><a href="#about">About me</a><a href="#services">Niche &amp; services</a><a href="#videos">Videography</a><a href="#photos">Photography</a><a href="#brands">Brands</a><a href="#rates">Rates</a><a href="#contact">Contact</a><button type="button" class="langbtn" aria-label="Switch language">ខ្មែរ</button></nav>
+    <div class="hero"><i class="blob b1"></i><i class="blob b2"></i>
+      <div class="htext"><div class="name s"><span>Dyna</span> <span>Era</span></div>
+      <p>UGC &amp; influencer portfolio</p><p class="tag"><span class="en-only">I make <span class="rot" id="rot">honest reviews</span></span><span class="km-only">ខ្ញុំធ្វើវីដេអូរីវ្យូស្មោះត្រង់ និង ASMR ដោះប្រអប់ផលិតផល</span></p>
+      <span class="open"><i></i>Open for collaborations</span>
+      <div class="socials"><a href="https://www.tiktok.com/@itssdyna">TikTok @itssdyna</a><a href="https://t.me/kansambathdyna">Telegram</a><a href="mailto:kansambathdyna@gmail.com">Email</a></div></div>
+      <div class="arch"><img src="img/hero.jpg" alt="Dyna Era wearing a pink skincare headband" style="object-position:center 20%"></div>
+    </div>
+  </header>
+
+  <section class="card stripes" id="about">
+    <div class="two">
+      <div class="arch"><img src="img/about.jpg" loading="lazy" alt="Dyna Era" style="object-position:center 25%"></div>
+      <div class="paper">
+        <h2>About <span class="s">Me</span></h2>
+        <p>Hi! I’m Dyna, a skincare and beauty creator. I make honest product reviews and ASMR unboxings that feel like a recommendation from a friend.</p>
+        <p>I film close-up textures, real first impressions, and clear sound, so your product is easy to see and easy to trust. Every video is made for TikTok and Reels.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card creamcard" id="real">
+    <div class="head"><h2>Real <span class="s">Talk</span></h2></div>
+    <div class="quotes"><blockquote><p>I show a product the way it really is, not like a perfect ad.</p><cite>Honest</cite></blockquote><blockquote><p>Real skin, real textures and real first impressions on camera.</p><cite>Real</cite></blockquote><blockquote><p>15+ brands have worked with me, from skincare to Grab.</p><cite>Trusted</cite></blockquote></div>
+  </section>
+
+  <section class="card pinkcard" id="services">
+    <div class="head"><h2>My niche &amp; <span class="s">Services</span></h2></div>
+    <div class="niche">
+      <div class="pills"><span>Skincare</span><span>Beauty</span><span>Unboxing</span><span>Routines</span></div>
+      <div class="arch" style="max-width:240px"><img src="img/niche.jpg" loading="lazy" alt="Dyna Era" style="object-position:center 25%"></div>
+      <ul class="list"><li>UGC videos</li><li>ASMR unboxings</li><li>PR package openings</li><li>Product reviews</li><li>First impressions</li><li>Posts on @itssdyna</li></ul>
+    </div>
+  </section>
+
+  <section class="card creamcard" id="videos">
+    <div class="head"><h2 class="s" style="font-size:clamp(44px,8vw,72px)">Videography</h2><p style="margin:6px 0 0">Tap a video to watch it on TikTok. Swipe for more →</p></div>
+    <div class="phones">
+      <a class="phone" href="https://vt.tiktok.com/ZSsUApjWm/" target="_blank" rel="noopener"><div class="screen"><img src="img/video-1.jpg" loading="lazy" alt="Video frame: unboxing a pink KOCOS PR box"><i></i></div>Unboxing PR: KOCOS</a>
+      <a class="phone" href="https://vt.tiktok.com/ZSsUAPnKH/" target="_blank" rel="noopener"><div class="screen"><img src="img/video-2.jpg" loading="lazy" alt="Video frame: ARUMORE by arumtown PR bag from Beauty World Cambodia"><i></i></div>Unboxing PR: ARUMORE</a>
+      <a class="phone" href="https://vt.tiktok.com/ZSsUAnRPA/" target="_blank" rel="noopener"><div class="screen"><img src="img/video-3.jpg" loading="lazy" alt="Video frame: PKA makeup brush"><i></i></div>PKA</a>
+      <a class="phone" href="https://vt.tiktok.com/ZSsUA3y6a/" target="_blank" rel="noopener"><div class="screen"><img src="img/video-4.jpg" loading="lazy" alt="Video frame: DR Althea PR box"><i></i></div>DR Althea</a>
+      <a class="phone" href="https://www.tiktok.com/@itssdyna" target="_blank" rel="noopener"><div class="screen"><img src="img/video-5.jpg" alt="Video frame: hair shine test with a magnifier" loading="lazy"><i></i></div>Hair shine test</a>
+      <a class="phone" href="https://www.tiktok.com/@itssdyna" target="_blank" rel="noopener"><div class="screen"><img src="img/video-6.jpg" alt="Video frame: Today’s unboxing" loading="lazy"><i></i></div>Today’s unboxing</a>
+      <a class="phone" href="https://www.tiktok.com/@itssdyna" target="_blank" rel="noopener"><div class="screen"><img src="img/video-7.jpg" alt="Video frame: Shidori unboxing" loading="lazy"><i></i></div>Shidori unboxing</a>
+      <a class="phone" href="https://www.tiktok.com/@itssdyna" target="_blank" rel="noopener"><div class="screen"><img src="img/video-8.jpg" alt="Video frame: salt scrub scent picker" loading="lazy"><i></i></div>Salt scrub scents</a>
+    </div>
+  </section>
+
+  <section class="card stripes" id="photos">
+    <div class="head"><h2 class="s" style="font-size:clamp(44px,8vw,72px)">Photography</h2><p style="margin:6px 0 0">Straight from my camera roll: real hauls, real unboxings.</p></div>
+    <div class="gallery"><figure><img src="img/photo-1.jpg" alt="PR haul with a heart-window gift bag" loading="lazy"><figcaption>PR haul</figcaption></figure><figure><img src="img/photo-2.jpg" alt="K-Secret Seoul 1988 skincare PR box" loading="lazy"><figcaption>K-Secret Seoul 1988</figcaption></figure><figure><img src="img/photo-3.jpg" alt="Unleashia Sorbet Cleanser PR box" loading="lazy"><figcaption>Unleashia cleanser</figcaption></figure><figure><img src="img/photo-4.jpg" alt="Dyna with K-Secret Seoul 1988 products" loading="lazy"><figcaption>With K-Secret</figcaption></figure><figure><img src="img/photo-5.jpg" alt="Organic skincare set in a PR box" loading="lazy"><figcaption>Organic skincare set</figcaption></figure><figure><img src="img/photo-6.jpg" alt="Coco Vivi hair care gift set" loading="lazy"><figcaption>Coco Vivi gift set</figcaption></figure></div>
+  </section>
+
+  <section class="card pinkcard" id="brands">
+    <div class="head"><h2>Brands I’ve <span class="s">Worked With</span></h2><p style="margin:8px 0 0;font-weight:500"><b class="count">15</b>+ <span>brands and counting</span></p></div>
+    <div class="marq"><div class="brandlist track"><span>KOCOS</span><span>ARUMORE by arumtown</span><span>PKA</span><span>DR Althea</span><span>Neary Skin</span><span>Unleashia</span><span>K-Secret Global</span><span>Grab</span><span>Neary Cambodia</span><span>ABJ</span><span>KK Cambodia</span><span>Luseta Cambodia</span><span>Glorious</span><span>Sister</span><span>Coco Vivi Cambodia</span><span aria-hidden="true">KOCOS</span><span aria-hidden="true">ARUMORE by arumtown</span><span aria-hidden="true">PKA</span><span aria-hidden="true">DR Althea</span><span aria-hidden="true">Neary Skin</span><span aria-hidden="true">Unleashia</span><span aria-hidden="true">K-Secret Global</span><span aria-hidden="true">Grab</span><span aria-hidden="true">Neary Cambodia</span><span aria-hidden="true">ABJ</span><span aria-hidden="true">KK Cambodia</span><span aria-hidden="true">Luseta Cambodia</span><span aria-hidden="true">Glorious</span><span aria-hidden="true">Sister</span><span aria-hidden="true">Coco Vivi Cambodia</span></div></div>
+  </section>
+
+  <section class="card creamcard" id="kind">
+    <div class="head"><h2>Kind <span class="s">Words</span></h2></div>
+    <div class="quotes"><blockquote><p>“I’m so proud of all your 3 videos this month. You improved a lot!”</p><cite>— Faa Sai</cite></blockquote><blockquote><p>“I’m checking all your videos and I’m so excited about them. I’m so proud of you. The way you change each video is very, very nice.”</p><cite>— Faa Sai</cite></blockquote><blockquote><p>“Your TikTok account looks so interesting and cute.”</p><cite>— Yu Danie</cite></blockquote></div>
+  </section>
+
+  <section class="card creamcard" id="how">
+    <div class="head"><h2>How we <span class="s">Work</span></h2></div>
+    <ol class="steps"><li><b>Brief</b><span>You tell me the product and what to highlight.</span></li><li><b>Film</b><span>I shoot it in my natural style and send a draft.</span></li><li><b>Revise</b><span>You ask for changes and I update the video.</span></li><li><b>Deliver</b><span>You get the final video, or I post it on @itssdyna.</span></li></ol>
+  </section>
+
+  <section class="card creamcard" id="rates">
+    <div class="head"><h2><span class="s">Rates</span> &amp; Services</h2><p style="margin:10px 0 0">Prices in USD. Using a video in paid ads costs extra.</p></div>
+    <div class="pk"><div><h3>Single video</h3><ul><li>1 video</li><li>Organic usage rights</li></ul><b>$10</b></div><div class="best"><span class="badge">Best value</span><h3>5 videos</h3><ul><li>5 videos</li><li>Organic usage rights</li><li>Only $6 per video</li></ul><b>$30</b></div><div><h3>Custom</h3><ul><li>Bigger campaigns or monthly content</li><li>ASMR unboxing</li><li>Post on @itssdyna</li></ul><b>Message me</b></div>
+    </div>
+  </section>
+
+  <section class="card pinkcard" id="brief">
+    <div class="head"><h2>Plan your <span class="s">Video</span></h2><p style="margin:8px 0 0">Pick what you need and I’ll prepare a message you can send me.</p></div>
+    <div class="builder"><div class="grp" data-k="pack"><b>How many videos?</b><button type="button" class="chip on" data-v="1 video ($10)">1 video · $10</button><button type="button" class="chip" data-v="5 videos ($30)">5 videos · $30</button></div><div class="grp" data-k="style"><b>Style</b><button type="button" class="chip on" data-v="UGC review">UGC review</button><button type="button" class="chip" data-v="ASMR unboxing">ASMR unboxing</button><button type="button" class="chip" data-v="UGC + ASMR">Both</button></div><div class="grp" data-k="prod"><b>Product</b><button type="button" class="chip on" data-v="skincare">Skincare</button><button type="button" class="chip" data-v="makeup">Makeup</button><button type="button" class="chip" data-v="hair and body">Hair &amp; body</button></div><div class="grp"><b>Your brand name</b><input id="brand" type="text" placeholder="Type your brand name" autocomplete="organization"></div><textarea id="msg" readonly rows="4" aria-label="Your message"></textarea><div class="acts"><a class="act" id="mail" href="mailto:kansambathdyna@gmail.com">Send by email</a><a class="act alt" href="https://t.me/kansambathdyna">Open Telegram</a><button type="button" class="act alt" id="copy">Copy message</button></div></div>
+  </section>
+
+  <section class="card stripes" id="contact">
+    <div class="contact">
+      <div>
+        <h2>Let’s connect &amp; <span class="s">Collaborate!</span></h2>
+        <p class="note">Tell me about your brand and the content you need.</p>
+        <div class="socials" style="margin-top:18px"><a href="mailto:kansambathdyna@gmail.com">kansambathdyna@gmail.com</a><a href="https://t.me/kansambathdyna">Telegram @kansambathdyna</a><a href="tel:0318120044">031 812 0044</a><a href="https://www.tiktok.com/@itssdyna">Message on TikTok</a></div>
+      </div>
+      <div class="arch" style="max-width:220px"><img src="img/contact.jpg" loading="lazy" alt="Dyna Era" style="object-position:center 15%"></div>
+    </div>
+  </section>
+</main>
+<footer class="foot">© 2026 Dyna Era · <a href="https://www.tiktok.com/@itssdyna">@itssdyna</a> · <a href="#top">Back to top ↑</a></footer>
+<script>
+(function(){
+var h=document.documentElement,bar=document.getElementById('bar');
+addEventListener('scroll',function(){bar.style.transform='scaleX('+(h.scrollTop/((h.scrollHeight-h.clientHeight)||1))+')'},{passive:true});
+if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
+var els=document.querySelectorAll('main>section,.phone,.pk>div,blockquote,figure,.pills span,.list li,.steps li');
+var cnt=document.querySelector('.count');if(cnt)cnt.textContent='0';
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;x.target.classList.add('in');io.unobserve(x.target)})},{threshold:.12});
+els.forEach(function(e){e.classList.add('rv');e.style.transitionDelay=([].indexOf.call(e.parentNode.children,e)%5)*80+'ms';io.observe(e)});
+if(cnt){var co=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;co.disconnect();var t=0,d=1200;(function f(n){t=t||n;var p=Math.min((n-t)/d,1);cnt.textContent=Math.round(15*p);if(p<1)requestAnimationFrame(f)})(performance.now())});co.observe(cnt)}
+})();
+</script>
+<script>
+(function(){
+var r=document.getElementById('rot'),w=['honest reviews','ASMR unboxings','skincare routines','glowy first impressions'],i=0;
+if(r&&!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(function(){r.classList.add('out');setTimeout(function(){i=(i+1)%w.length;r.textContent=w[i];r.classList.remove('out')},350)},2600);
+var sel={},msg=document.getElementById('msg'),mail=document.getElementById('mail');
+function up(){var t='Hi Dyna! I’d like to order: '+sel.pack+'.\nStyle: '+sel.style+'.\nProduct: '+sel.prod+'.\nMy brand name is: '+document.getElementById('brand').value;msg.value=t;mail.href='mailto:kansambathdyna@gmail.com?subject='+encodeURIComponent('Video request')+'&body='+encodeURIComponent(t)}
+document.querySelectorAll('.grp[data-k]').forEach(function(g){sel[g.dataset.k]=g.querySelector('.on').dataset.v;g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on')});b.classList.add('on');sel[g.dataset.k]=b.dataset.v;up()})});
+up();document.getElementById('brand').addEventListener('input',up);
+document.getElementById('copy').addEventListener('click',function(){var b=this;if(!navigator.clipboard){msg.select();return}navigator.clipboard.writeText(msg.value).then(function(){b.textContent='Copied!'},function(){msg.select()});setTimeout(function(){b.textContent='Copy message'},1800)});
+})();
+</script>
+<script>
+(function(){
+var st=document.getElementById('sticky'),fab=document.querySelector('.fab');
+addEventListener('scroll',function(){st.classList.toggle('show',scrollY>520)},{passive:true});
+if('IntersectionObserver' in window){var v=0,o=new IntersectionObserver(function(es){es.forEach(function(e){v+=e.isIntersecting?1:-1});fab.classList.toggle('hide',v>0)});
+['brief','contact'].forEach(function(i){o.observe(document.getElementById(i))})}
+})();
+</script>
+<script>
+(function(){
+var D=[
+['.topnav a',['អំពីខ្ញុំ','សេវាកម្ម','វីដេអូ','រូបថត','ម៉ាក','តម្លៃ','ទំនាក់ទំនង']],
+['.hero .htext>p:not(.tag)',['ផលប័ត្រការងារ UGC និង Influencer']],
+['.open',['<i></i>កំពុងទទួលសហការជាមួយម៉ាកថ្មីៗ']],
+['#about h2',['អំពីខ្ញុំ']],
+['#about .paper p',['សួស្តី! ខ្ញុំគឺ Dyna ជាអ្នកបង្កើតមាតិកាអំពីការថែរក្សាស្បែក និងសម្រស់។ ខ្ញុំធ្វើវីដេអូរីវ្យូផលិតផលដោយស្មោះត្រង់ និងវីដេអូ ASMR ដោះប្រអប់ ដែលមានអារម្មណ៍ដូចមិត្តភក្តិណែនាំផលិតផលឲ្យ។','ខ្ញុំថតជិតៗឲ្យឃើញវាយនភាពផលិតផល មតិដំបូងពិតៗ និងសំឡេងច្បាស់ ដើម្បីឲ្យផលិតផលរបស់អ្នកមើលងាយ និងទុកចិត្តបាន។ វីដេអូទាំងអស់ធ្វើសម្រាប់ TikTok និង Reels។']],
+['#real h2',['និយាយត្រង់ៗ']],
+['#real blockquote p',['ខ្ញុំបង្ហាញផលិតផលតាមការពិត មិនមែនដូចការផ្សាយពាណិជ្ជកម្មដែលឥតខ្ចោះនោះទេ។','ស្បែកពិត វាយនភាពពិត និងមតិដំបូងពិតៗនៅមុខកាមេរ៉ា។','ម៉ាកជាង ១៥ បានធ្វើការជាមួយខ្ញុំ ចាប់ពីផលិតផលថែស្បែករហូតដល់ Grab។']],
+['#real cite',['ស្មោះត្រង់','ពិត','ទុកចិត្ត']],
+['#services h2',['ប្រភេទ និងសេវាកម្ម']],
+['.pills span',['ថែរក្សាស្បែក','សម្រស់','ដោះប្រអប់','ទម្លាប់ថែស្បែក']],
+['.list li',['វីដេអូ UGC','ASMR ដោះប្រអប់','ដោះប្រអប់កញ្ចប់ PR','រីវ្យូផលិតផល','មតិដំបូង','ផុសលើ @itssdyna']],
+['#videos h2',['វីដេអូ']],
+['#videos .head p',['ចុចលើវីដេអូដើម្បីមើលក្នុង TikTok។ អូសដើម្បីមើលបន្ថែម →']],
+['#photos h2',['រូបថត']],
+['#photos .head p',['ចេញពីទូរស័ព្ទរបស់ខ្ញុំផ្ទាល់៖ កញ្ចប់ផលិតផលពិត ការដោះប្រអប់ពិត។']],
+['#brands h2',['ម៉ាកដែលបានសហការជាមួយខ្ញុំ']],
+['#brands .head p span',['ម៉ាក ហើយនៅបន្តទៀត']],
+['#how h2',['របៀបធ្វើការជាមួយគ្នា']],
+['.steps li b',['សង្ខេបការងារ','ថតវីដេអូ','កែតម្រូវ','ប្រគល់ជូន']],
+['.steps li span',['អ្នកប្រាប់ខ្ញុំអំពីផលិតផល និងចំណុចដែលចង់បង្ហាញ។','ខ្ញុំថតតាមស្ទីលធម្មជាតិរបស់ខ្ញុំ ហើយផ្ញើសេចក្តីព្រាងឲ្យអ្នក។','អ្នកស្នើកែប្រែ ហើយខ្ញុំកែវីដេអូឡើងវិញ។','អ្នកទទួលវីដេអូចុងក្រោយ ឬខ្ញុំផុសលើ @itssdyna។']],
+['#rates h2',['តម្លៃ និងសេវាកម្ម']],
+['#rates .head p',['តម្លៃជាដុល្លារអាមេរិក។ ការប្រើវីដេអូធ្វើពាណិជ្ជកម្មបង់ប្រាក់មានតម្លៃបន្ថែម។']],
+['.pk h3',['វីដេអូតែមួយ','វីដេអូ ៥','តាមតម្រូវការ']],
+['.badge',['ល្អបំផុត']],
+['.pk li',['វីដេអូ ១','សិទ្ធិប្រើប្រាស់ធម្មតា','វីដេអូ ៥','សិទ្ធិប្រើប្រាស់ធម្មតា','ត្រឹមតែ $៦ ក្នុងមួយវីដេអូ','យុទ្ធនាការធំៗ ឬមាតិកាប្រចាំខែ','ASMR ដោះប្រអប់','ផុសលើ @itssdyna']],
+['.pk>div:last-child b',['ផ្ញើសារមកខ្ញុំ']],
+['#brief h2',['រៀបចំវីដេអូរបស់អ្នក']],
+['#brief .head p',['ជ្រើសរើសអ្វីដែលអ្នកត្រូវការ ហើយខ្ញុំនឹងរៀបចំសារឲ្យអ្នកផ្ញើមកខ្ញុំ។']],
+['.grp b',['ចំនួនវីដេអូ?','ស្ទីល','ផលិតផល','ឈ្មោះម៉ាករបស់អ្នក']],
+['#mail',['ផ្ញើតាមអ៊ីមែល']],
+['#contact h2',['តោះភ្ជាប់ទំនាក់ទំនង និងសហការជាមួយគ្នា!']],
+['#contact .note',['ប្រាប់ខ្ញុំអំពីម៉ាករបស់អ្នក និងមាតិកាដែលអ្នកត្រូវការ។']],
+['.fab',['សហការជាមួយខ្ញុំ ♡']],
+['.sticky a',['វីដេអូ','ម៉ាក','តម្លៃ','រៀបចំ','ទំនាក់ទំនង']]
+];
+var bs=document.querySelectorAll('.langbtn');
+function set(km){
+ document.documentElement.lang=km?'km':'en';
+ D.forEach(function(d){document.querySelectorAll(d[0]).forEach(function(e,i){if(e.dataset.en===undefined)e.dataset.en=e.innerHTML;e.innerHTML=(km&&d[1][i]!==undefined)?d[1][i]:e.dataset.en})});
+ bs.forEach(function(b){b.textContent=km?'English':'ខ្មែរ'});
+ try{localStorage.setItem('lang',km?'km':'en')}catch(e){}
+}
+bs.forEach(function(b){b.addEventListener('click',function(){set(document.documentElement.lang!=='km')})});
+try{if(localStorage.getItem('lang')==='km')set(true)}catch(e){}
+})();
+</script>
+</body>
+</html>
