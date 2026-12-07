@@ -20,12 +20,12 @@
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1210;--text:#f5e6df}}
 :root[data-theme="dark"]{--bg:#1b1210;--text:#f5e6df}
-html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 "Jost",system-ui,sans-serif}
 a{color:inherit}
 :focus-visible{outline:3px solid #d86f93;outline-offset:3px;border-radius:6px}
-main{max-width:1100px;margin:0 auto;padding:20px;display:grid;gap:20px}
+main{max-width:1100px;margin:0 auto;padding:20px max(20px,env(safe-area-inset-right,0px)) 20px max(20px,env(safe-area-inset-left,0px));display:grid;gap:20px}
 .card{border:2px solid var(--ink);border-radius:28px;overflow:hidden;color:var(--ink)}
 .s{font-family:"Pinyon Script","Cormorant Garamond",cursive;font-weight:400}
 h1,h2{font:600 clamp(34px,6vw,58px)/1 "Cormorant Garamond",Georgia,serif;margin:0;letter-spacing:.01em}
@@ -113,20 +113,20 @@ blockquote p{margin:0 0 12px;font:500 21px/1.35 "Cormorant Garamond",serif;font-
 .chip{border:1.5px solid var(--ink);background:var(--cream);color:var(--ink);border-radius:999px;padding:10px 18px;font:500 15px "Jost",sans-serif;cursor:pointer;transition:transform .2s,background .2s}.chip:hover{transform:translateY(-2px)}.chip.on{background:var(--brown);color:var(--cream)}
 #msg{width:100%;field-sizing:content;border:1.5px solid var(--ink);border-radius:16px;padding:14px;background:rgba(255,255,255,.7);color:var(--ink);font:400 16px/1.5 "Jost",sans-serif;resize:none}
 .acts{display:flex;flex-wrap:wrap;gap:10px}.act{padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);background:var(--brown);color:var(--cream);font:500 15px "Jost",sans-serif;text-decoration:none;cursor:pointer}.act.alt{background:transparent;color:var(--ink)}
-.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--brown);color:var(--cream);padding:12px 20px;border-radius:999px;border:2px solid var(--cream);text-decoration:none;font-weight:500;box-shadow:0 10px 24px -10px #000}
+.fab{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--brown);color:var(--cream);padding:12px 20px;border-radius:999px;border:2px solid var(--cream);text-decoration:none;font-weight:500;box-shadow:0 10px 24px -10px #000}
 @media (prefers-reduced-motion:no-preference){.fab{animation:fabp 2.4s ease-in-out infinite}.pk .best{animation:glow 3s ease-in-out infinite}}
 @keyframes fabp{50%{transform:translateY(-5px)}}@keyframes glow{50%{box-shadow:0 0 0 6px rgba(242,156,185,.45)}}
 .phones{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 32px;padding-bottom:20px}.phone{flex:0 0 210px;scroll-snap-align:start}
 .open{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:14px;background:rgba(255,255,255,.75);border:1.5px solid var(--ink);border-radius:999px;padding:5px 14px;width:max-content}.open i{width:9px;height:9px;border-radius:50%;background:#2fa86b}
 .steps{list-style:none;margin:0;padding:24px 32px 36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:18px;counter-reset:s}.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:10px}.steps li::before{content:counter(s);font:400 46px/1 "Pinyon Script",cursive;display:block;color:var(--brown)}.steps b{font:600 21px "Cormorant Garamond",serif}.steps span{display:block;font-size:15px}
 #brand{width:100%;max-width:420px;border:1.5px solid var(--ink);border-radius:999px;padding:11px 18px;background:rgba(255,255,255,.8);color:var(--ink);font:400 16px "Jost",sans-serif}
-.sticky{position:fixed;top:0;left:0;right:0;z-index:45;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:calc(10px + env(safe-area-inset-top,0px)) 20px 10px;background:var(--pink);border-bottom:2px solid var(--ink);color:var(--ink);transition:transform .35s,visibility .35s}.sticky:not(.show){transform:translateY(-110%);visibility:hidden}
+.sticky{position:fixed;top:0;left:0;right:0;z-index:45;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:calc(10px + env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) 10px max(20px,env(safe-area-inset-left,0px));background:var(--pink);border-bottom:2px solid var(--ink);color:var(--ink);transition:transform .35s,visibility .35s}.sticky:not(.show){transform:translateY(-110%);visibility:hidden}
 .sticky b{font:400 28px "Pinyon Script",cursive;white-space:nowrap}.sticky div{display:flex;gap:18px;font:500 12px "Jost",sans-serif;letter-spacing:.12em;text-transform:uppercase}.sticky a{text-decoration:none}
-.fab{transition:opacity .3s}.fab.hide{opacity:0;pointer-events:none}
+.fab{transition:opacity .3s,visibility .3s}.fab.hide{opacity:0;pointer-events:none;visibility:hidden}
 .foot{max-width:1100px;margin:0 auto;padding:10px 20px 90px;text-align:center;font-size:14px;opacity:.85}
 @media (max-width:640px){.sticky div a:nth-child(-n+2){display:none}}
 @media (max-width:400px){.sticky{gap:10px;padding-left:14px;padding-right:14px}.sticky div{gap:12px}.sticky div a:nth-child(3){display:none}}
-@media (max-width:319px){.sticky b{font-size:22px}.sticky div{gap:8px}}
+@media (max-width:319px){.sticky b{font-size:22px}.sticky div{gap:8px}.socials a{overflow-wrap:anywhere}}
 @media (prefers-reduced-motion:no-preference){.open i{animation:ping 1.8s ease-out infinite}}
 @keyframes ping{from{box-shadow:0 0 0 0 rgba(47,168,107,.6)}to{box-shadow:0 0 0 10px rgba(47,168,107,0)}}
 .km-only{display:none}html[lang="km"] .km-only{display:inline}html[lang="km"] .en-only{display:none}
@@ -261,9 +261,11 @@ document.getElementById('copy').addEventListener('click',function(){var b=this;i
 </script>
 <script>
 (function(){
-var st=document.getElementById('sticky'),fab=document.querySelector('.fab');
-addEventListener('scroll',function(){st.classList.toggle('show',scrollY>520)},{passive:true});
-if('IntersectionObserver' in window){var v=0,o=new IntersectionObserver(function(es){es.forEach(function(e){v+=e.isIntersecting?1:-1});fab.classList.toggle('hide',v>0)});
+var st=document.getElementById('sticky'),fab=document.querySelector('.fab'),vis={};
+// the button shows with the sticky bar (at the top it covered the name on small phones) and hides over Plan and Contact
+function up(){var s=scrollY>520;st.classList.toggle('show',s);fab.classList.toggle('hide',!s||vis.brief||vis.contact)}
+addEventListener('scroll',up,{passive:true});up();
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target.id]=e.isIntersecting});up()});
 ['brief','contact'].forEach(function(i){o.observe(document.getElementById(i))})}
 })();
 </script>
