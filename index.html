@@ -8,6 +8,7 @@
 <meta property="og:title" content="Dyna Era – UGC &amp; Influencer Portfolio">
 <meta property="og:description" content="Honest skincare reviews and ASMR unboxings. 15+ brands. See my work and plan a video.">
 <meta name="theme-color" content="#f8cfdb">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%235a3a2e'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23f8cfdb'%3ED%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@400;500&amp;family=Pinyon+Script&amp;family=Noto+Sans+Khmer:wght@400;500;600&amp;display=swap">
@@ -77,11 +78,11 @@ a.phone{display:block;color:inherit;text-decoration:none}
 
 .hero{flex-direction:row;align-items:center;justify-content:space-between;position:relative;overflow:hidden;gap:32px}
 .hero .htext{position:relative;z-index:1;display:grid;gap:16px}
-.hero .name{font-size:clamp(56px,10vw,120px)}.hero .name span{display:inline-block}
+.hero .name{font-size:clamp(56px,10vw,120px);letter-spacing:normal}.hero .name span{display:inline-block}
 .hero .tag{text-transform:none;letter-spacing:0;font:400 18px/1.5 "Jost",sans-serif;max-width:34ch}
 .hero .arch{flex:0 0 260px;margin:0;position:relative;z-index:1}
 .blob{position:absolute;border-radius:50%;filter:blur(38px);opacity:.6;pointer-events:none}.b1{width:240px;height:240px;background:#fff;top:-60px;left:34%}.b2{width:200px;height:200px;background:#f29cb9;bottom:-50px;right:22%}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:22px;padding:24px 32px 36px}.gallery figure{margin:0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:22px;padding:24px 32px 36px}.gallery figure{margin:0}
 .gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;border:3px solid var(--cream);display:block;transition:transform .4s ease}
 .gallery figure:nth-child(odd) img{transform:rotate(-2deg)}.gallery figure:nth-child(even) img{transform:rotate(2deg)}.gallery figure:hover img{transform:rotate(0) scale(1.04)}
 .gallery figcaption{text-align:center;font:500 13px "Jost";letter-spacing:.1em;text-transform:uppercase;margin-top:12px}
@@ -110,12 +111,12 @@ blockquote p{margin:0 0 12px;font:500 21px/1.35 "Cormorant Garamond",serif;font-
 .pk .best{background:var(--brown);color:var(--cream);position:relative}.badge{position:absolute;top:-13px;right:16px;background:#f29cb9;color:#2b1a35;border-radius:999px;padding:4px 14px;font:500 12px "Jost";letter-spacing:.1em;text-transform:uppercase}
 .builder{display:grid;gap:18px;padding:24px 32px 36px}.grp{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.grp b{flex-basis:100%;font:600 20px "Cormorant Garamond",serif}
 .chip{border:1.5px solid var(--ink);background:var(--cream);color:var(--ink);border-radius:999px;padding:10px 18px;font:500 15px "Jost",sans-serif;cursor:pointer;transition:transform .2s,background .2s}.chip:hover{transform:translateY(-2px)}.chip.on{background:var(--brown);color:var(--cream)}
-#msg{width:100%;border:1.5px solid var(--ink);border-radius:16px;padding:14px;background:rgba(255,255,255,.7);color:var(--ink);font:400 16px/1.5 "Jost",sans-serif;resize:none}
+#msg{width:100%;field-sizing:content;border:1.5px solid var(--ink);border-radius:16px;padding:14px;background:rgba(255,255,255,.7);color:var(--ink);font:400 16px/1.5 "Jost",sans-serif;resize:none}
 .acts{display:flex;flex-wrap:wrap;gap:10px}.act{padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);background:var(--brown);color:var(--cream);font:500 15px "Jost",sans-serif;text-decoration:none;cursor:pointer}.act.alt{background:transparent;color:var(--ink)}
 .fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--brown);color:var(--cream);padding:12px 20px;border-radius:999px;border:2px solid var(--cream);text-decoration:none;font-weight:500;box-shadow:0 10px 24px -10px #000}
 @media (prefers-reduced-motion:no-preference){.fab{animation:fabp 2.4s ease-in-out infinite}.pk .best{animation:glow 3s ease-in-out infinite}}
 @keyframes fabp{50%{transform:translateY(-5px)}}@keyframes glow{50%{box-shadow:0 0 0 6px rgba(242,156,185,.45)}}
-.phones{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:20px}.phone{flex:0 0 210px;scroll-snap-align:start}
+.phones{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 32px;padding-bottom:20px}.phone{flex:0 0 210px;scroll-snap-align:start}
 .open{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:14px;background:rgba(255,255,255,.75);border:1.5px solid var(--ink);border-radius:999px;padding:5px 14px;width:max-content}.open i{width:9px;height:9px;border-radius:50%;background:#2fa86b}
 .steps{list-style:none;margin:0;padding:24px 32px 36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:18px;counter-reset:s}.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:10px}.steps li::before{content:counter(s);font:400 46px/1 "Pinyon Script",cursive;display:block;color:var(--brown)}.steps b{font:600 21px "Cormorant Garamond",serif}.steps span{display:block;font-size:15px}
 #brand{width:100%;max-width:420px;border:1.5px solid var(--ink);border-radius:999px;padding:11px 18px;background:rgba(255,255,255,.8);color:var(--ink);font:400 16px "Jost",sans-serif}
@@ -125,6 +126,7 @@ blockquote p{margin:0 0 12px;font:500 21px/1.35 "Cormorant Garamond",serif;font-
 .foot{max-width:1100px;margin:0 auto;padding:10px 20px 90px;text-align:center;font-size:14px;opacity:.85}
 @media (max-width:640px){.sticky div a:nth-child(-n+2){display:none}}
 @media (max-width:400px){.sticky{gap:10px;padding-left:14px;padding-right:14px}.sticky div{gap:12px}.sticky div a:nth-child(3){display:none}}
+@media (max-width:319px){.sticky b{font-size:22px}.sticky div{gap:8px}}
 @media (prefers-reduced-motion:no-preference){.open i{animation:ping 1.8s ease-out infinite}}
 @keyframes ping{from{box-shadow:0 0 0 0 rgba(47,168,107,.6)}to{box-shadow:0 0 0 10px rgba(47,168,107,0)}}
 .km-only{display:none}html[lang="km"] .km-only{display:inline}html[lang="km"] .en-only{display:none}
@@ -132,6 +134,7 @@ blockquote p{margin:0 0 12px;font:500 21px/1.35 "Cormorant Garamond",serif;font-
 html[lang="km"] *{font-family:"Noto Sans Khmer","Jost",system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important}
 html[lang="km"] .name,html[lang="km"] .name span,html[lang="km"] .sticky b{font-family:"Pinyon Script",cursive!important}
 html[lang="km"] body{line-height:1.95}html[lang="km"] h2{line-height:1.5}
+html[lang="km"] blockquote p{font-style:normal}html[lang="km"] .topnav,html[lang="km"] .pills span,html[lang="km"] .list{font-size:14px}
 </style>
 </head>
 <body>
@@ -142,7 +145,7 @@ html[lang="km"] body{line-height:1.95}html[lang="km"] h2{line-height:1.5}
   <header class="card" id="top">
     <nav class="topnav" aria-label="Sections"><a href="#about">About me</a><a href="#services">Niche &amp; services</a><a href="#videos">Videography</a><a href="#photos">Photography</a><a href="#brands">Brands</a><a href="#rates">Rates</a><a href="#contact">Contact</a><button type="button" class="langbtn" aria-label="Switch language">ខ្មែរ</button></nav>
     <div class="hero"><i class="blob b1"></i><i class="blob b2"></i>
-      <div class="htext"><div class="name s"><span>Dyna</span> <span>Era</span></div>
+      <div class="htext"><h1 class="name s"><span>Dyna</span> <span>Era</span></h1>
       <p>UGC &amp; influencer portfolio</p><p class="tag"><span class="en-only">I make <span class="rot" id="rot">honest reviews</span></span><span class="km-only">ខ្ញុំធ្វើវីដេអូរីវ្យូស្មោះត្រង់ និង ASMR ដោះប្រអប់ផលិតផល</span></p>
       <span class="open"><i></i>Open for collaborations</span>
       <div class="socials"><a href="https://www.tiktok.com/@itssdyna">TikTok @itssdyna</a><a href="https://t.me/kansambathdyna">Telegram</a><a href="mailto:kansambathdyna@gmail.com">Email</a></div></div>
@@ -217,7 +220,7 @@ html[lang="km"] body{line-height:1.95}html[lang="km"] h2{line-height:1.5}
 
   <section class="card pinkcard" id="brief">
     <div class="head"><h2>Plan your <span class="s">Video</span></h2><p style="margin:8px 0 0">Pick what you need and I’ll prepare a message you can send me.</p></div>
-    <div class="builder"><div class="grp" data-k="pack"><b>How many videos?</b><button type="button" class="chip on" data-v="1 video ($10)">1 video · $10</button><button type="button" class="chip" data-v="5 videos ($30)">5 videos · $30</button></div><div class="grp" data-k="style"><b>Style</b><button type="button" class="chip on" data-v="UGC review">UGC review</button><button type="button" class="chip" data-v="ASMR unboxing">ASMR unboxing</button><button type="button" class="chip" data-v="UGC + ASMR">Both</button></div><div class="grp" data-k="prod"><b>Product</b><button type="button" class="chip on" data-v="skincare">Skincare</button><button type="button" class="chip" data-v="makeup">Makeup</button><button type="button" class="chip" data-v="hair and body">Hair &amp; body</button></div><div class="grp"><b>Your brand name</b><input id="brand" type="text" placeholder="Type your brand name" autocomplete="organization"></div><textarea id="msg" readonly rows="4" aria-label="Your message"></textarea><div class="acts"><a class="act" id="mail" href="mailto:kansambathdyna@gmail.com">Send by email</a><a class="act alt" href="https://t.me/kansambathdyna">Open Telegram</a><button type="button" class="act alt" id="copy">Copy message</button></div></div>
+    <div class="builder"><div class="grp" data-k="pack"><b>How many videos?</b><button type="button" class="chip on" data-v="1 video ($10)">1 video · $10</button><button type="button" class="chip" data-v="5 videos ($30)">5 videos · $30</button></div><div class="grp" data-k="style"><b>Style</b><button type="button" class="chip on" data-v="UGC review">UGC review</button><button type="button" class="chip" data-v="ASMR unboxing">ASMR unboxing</button><button type="button" class="chip" data-v="UGC + ASMR">Both</button></div><div class="grp" data-k="prod"><b>Product</b><button type="button" class="chip on" data-v="skincare">Skincare</button><button type="button" class="chip" data-v="makeup">Makeup</button><button type="button" class="chip" data-v="hair and body">Hair &amp; body</button></div><div class="grp"><b id="brandlbl">Your brand name</b><input id="brand" aria-labelledby="brandlbl" type="text" placeholder="Type your brand name" autocomplete="organization"></div><textarea id="msg" readonly rows="6" aria-label="Your message"></textarea><div class="acts"><a class="act" id="mail" href="mailto:kansambathdyna@gmail.com">Send by email</a><a class="act alt" href="https://t.me/kansambathdyna">Open Telegram</a><button type="button" class="act alt" id="copy">Copy message</button></div></div>
   </section>
 
   <section class="card stripes" id="contact">
@@ -225,7 +228,7 @@ html[lang="km"] body{line-height:1.95}html[lang="km"] h2{line-height:1.5}
       <div>
         <h2>Let’s connect &amp; <span class="s">Collaborate!</span></h2>
         <p class="note">Tell me about your brand and the content you need.</p>
-        <div class="socials" style="margin-top:18px"><a href="mailto:kansambathdyna@gmail.com">kansambathdyna@gmail.com</a><a href="https://t.me/kansambathdyna">Telegram @kansambathdyna</a><a href="tel:0318120044">031 812 0044</a><a href="https://www.tiktok.com/@itssdyna">Message on TikTok</a></div>
+        <div class="socials" style="margin-top:18px"><a href="mailto:kansambathdyna@gmail.com">kansambathdyna@gmail.com</a><a href="https://t.me/kansambathdyna">Telegram @kansambathdyna</a><a href="tel:+855318120044">031 812 0044</a><a href="https://www.tiktok.com/@itssdyna">Message on TikTok</a></div>
       </div>
       <div class="arch" style="max-width:220px"><img src="img/contact.jpg" loading="lazy" alt="Dyna Era" style="object-position:center 15%"></div>
     </div>
@@ -252,7 +255,8 @@ var sel={},msg=document.getElementById('msg'),mail=document.getElementById('mail
 function up(){var t='Hi Dyna! I’d like to order: '+sel.pack+'.\nStyle: '+sel.style+'.\nProduct: '+sel.prod+'.\nMy brand name is: '+document.getElementById('brand').value;msg.value=t;mail.href='mailto:kansambathdyna@gmail.com?subject='+encodeURIComponent('Video request')+'&body='+encodeURIComponent(t)}
 document.querySelectorAll('.grp[data-k]').forEach(function(g){sel[g.dataset.k]=g.querySelector('.on').dataset.v;g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on')});b.classList.add('on');sel[g.dataset.k]=b.dataset.v;up()})});
 up();document.getElementById('brand').addEventListener('input',up);
-document.getElementById('copy').addEventListener('click',function(){var b=this;if(!navigator.clipboard){msg.select();return}navigator.clipboard.writeText(msg.value).then(function(){b.textContent='Copied!'},function(){msg.select()});setTimeout(function(){b.textContent='Copy message'},1800)});
+function km(){return document.documentElement.lang==='km'}
+document.getElementById('copy').addEventListener('click',function(){var b=this;if(!navigator.clipboard){msg.select();return}navigator.clipboard.writeText(msg.value).then(function(){b.textContent=km()?'បានចម្លង!':'Copied!'},function(){msg.select()});setTimeout(function(){b.textContent=km()?'ចម្លងសារ':'Copy message'},1800)});
 })();
 </script>
 <script>
@@ -299,6 +303,13 @@ var D=[
 ['#contact h2',['តោះភ្ជាប់ទំនាក់ទំនង និងសហការជាមួយគ្នា!']],
 ['#contact .note',['ប្រាប់ខ្ញុំអំពីម៉ាករបស់អ្នក និងមាតិកាដែលអ្នកត្រូវការ។']],
 ['.fab',['សហការជាមួយខ្ញុំ ♡']],
+['#kind h2',['ពាក្យសម្តីល្អៗ']],
+['.chip',['វីដេអូ ១ · $10','វីដេអូ ៥ · $30','រីវ្យូ UGC','ASMR ដោះប្រអប់','ទាំងពីរ','ថែរក្សាស្បែក','គ្រឿងសម្អាង','សក់ និងរាងកាយ']],
+['.acts a.alt',['បើក Telegram']],
+['#copy',['ចម្លងសារ']],
+['.hero .socials a[href^="mailto"]',['អ៊ីមែល']],
+['#contact .socials a[href*="tiktok"]',['ផ្ញើសារតាម TikTok']],
+['.foot a[href="#top"]',['ត្រឡប់ទៅខាងលើ ↑']],
 ['.sticky a',['វីដេអូ','ម៉ាក','តម្លៃ','រៀបចំ','ទំនាក់ទំនង']]
 ];
 var bs=document.querySelectorAll('.langbtn');
@@ -306,10 +317,12 @@ function set(km){
  document.documentElement.lang=km?'km':'en';
  D.forEach(function(d){document.querySelectorAll(d[0]).forEach(function(e,i){if(e.dataset.en===undefined)e.dataset.en=e.innerHTML;e.innerHTML=(km&&d[1][i]!==undefined)?d[1][i]:e.dataset.en})});
  bs.forEach(function(b){b.textContent=km?'English':'ខ្មែរ'});
+ document.getElementById('brand').placeholder=km?'វាយឈ្មោះម៉ាករបស់អ្នក':'Type your brand name';
  try{localStorage.setItem('lang',km?'km':'en')}catch(e){}
 }
 bs.forEach(function(b){b.addEventListener('click',function(){set(document.documentElement.lang!=='km')})});
-try{if(localStorage.getItem('lang')==='km')set(true)}catch(e){}
+// always run once so every English label is saved before anything (e.g. "Copied!") changes it
+var k=false;try{k=localStorage.getItem('lang')==='km'}catch(e){}set(k);
 })();
 </script>
 </body>
